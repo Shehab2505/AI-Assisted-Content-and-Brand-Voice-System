@@ -13,7 +13,7 @@ The system defines the brand voice, maps content pillars to funnel stages and cu
 - Osama Nagiub
 - Mostafa Othman
 - Mohamed
-- Karim 
+
 
 ## Work Plan
 1. Define Quanthos positioning and target audience.
